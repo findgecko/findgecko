@@ -27,7 +27,7 @@ window.GECKOS_DATA = {
       "birth": "2026/1/11",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_5916.jpg",
@@ -155,7 +155,7 @@ window.GECKOS_DATA = {
       "birth": "2026/2/11",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_5960.jpg",
@@ -203,7 +203,7 @@ window.GECKOS_DATA = {
       "birth": "2026/4/21",
       "weight": "",
       "price": "",
-      "status": "reserved",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_5979.jpg",
@@ -299,7 +299,7 @@ window.GECKOS_DATA = {
       "birth": "2026/4/7",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_6009.jpg",
@@ -411,7 +411,7 @@ window.GECKOS_DATA = {
       "birth": "2026/4/14",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_6044.jpg",
@@ -523,7 +523,7 @@ window.GECKOS_DATA = {
       "birth": "2026/3/24",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_6074.jpg",
@@ -571,7 +571,7 @@ window.GECKOS_DATA = {
       "birth": "2026/1/21",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "",
       "photos": [
         "main.jpg",
