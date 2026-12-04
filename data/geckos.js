@@ -395,7 +395,7 @@ window.GECKOS_DATA = {
       "birth": "2026/4/14",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_6039.jpg",
@@ -507,7 +507,7 @@ window.GECKOS_DATA = {
       "birth": "2026/3/24",
       "weight": "",
       "price": "",
-      "status": "available",
+      "status": "sold",
       "note": "照片拍攝於 2026.6.4",
       "photos": [
         "IMG_6070.jpg",
